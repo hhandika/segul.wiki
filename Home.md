@@ -4,7 +4,7 @@ This docs provide all details on using the app.
 
 ## Table of Contents
 
-- [Installation](/2.-Installation.md)
+- [Installation](https://github.com/hhandika/segul/wiki/2.-Installation)
   - [Using a pre-compiled binary](#using-a-pre-compiled-binary)
   - [Installing using the Cargo Package Manager](#installing-using-the-cargo-package-manager)
   - [Installing from a GitHub repository](#installing-from-a-github-repository)
