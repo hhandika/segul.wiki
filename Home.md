@@ -1,37 +1,4 @@
-## Table of Contents
-
-- [Supported Platforms](#supported-platforms)
-- [Quick Start](#quick-start)
-- [Installation](#installation)
-  - [Using a pre-compiled binary](#using-a-pre-compiled-binary)
-  - [Installing using the Cargo Package Manager](#installing-using-the-cargo-package-manager)
-  - [Installing from a GitHub repository](#installing-from-a-github-repository)
-- [Command Structure](#command-structure)
-  - [Available subcommands](#available-subcommands)
-  - [Input options](#input-options)
-  - [Input format](#input-format)
-  - [Output](#output)
-  - [Output format](#output-format)
-  - [Data types](#data-types)
-  - [Special options](#special-options)
-  - [Special flags](#special-flags)
-- [Usages](#usages)
-  - [Converting sequences to a different format](#converting-sequences-to-a-different-format)
-  - [Concatenating alignments](#concatenating-alignments)
-  - [Filtering alignments](#filtering-alignments)
-  - [Computing sequence summary statistics](#computing-sequence-summary-statistics)
-  - [Finding all IDs in a collection of alignments](#finding-all-ids-in-a-collection-of-alignments)
-
-## Supported Platforms
-
-The app may work in any Rust supported [platform](https://doc.rust-lang.org/nightly/rustc/platform-support.html). Below is a list of operating system that we tested and is guaranteed to work:
-
-- Linux
-- MacOS
-- Windows
-- Windows Subsystem for Linux (WSL)
-
-## Quick Start
+# Quick Start
 
 If you are familiar with [the Rust programming language](https://en.wikipedia.org/wiki/Rust_(programming_language)) and its development [toolchain](https://www.rust-lang.org/learn/get-started), the best option is to install the app using the Rust package manager: [cargo](https://doc.rust-lang.org/cargo/getting-started/installation.html). In addition to cargo, for Linux system (including WSL), it requires the C-development toolkit, `build-essential` for Debian-based distributions or its equivalent in other Linux distributions.
 
@@ -223,37 +190,7 @@ Then, try to call SEGUL:
 segul --version
 ```
 
-## Updating the app
 
-If you install the app using cargo, updating the app is the same as installing it:
-
-```Bash
-cargo install segul
-```
-
-Cargo will check whether the version of the app in your computer different from the version in the Rust package repository ([crates.io](https://crates.io/crates/segul)) and will install the newer version if it is available. Similar procedure is also applied for installing from the GitHub repository:
-
-```Bash
-cargo install --git https://github.com/hhandika/segul.git
-```
-
-If you used the pre-compiled binary, replace the old binary with the newer version manually.
-
-## Uninstalling the app
-
-It is also easy to do if you install the app using cargo:
-
-```Bash
-cargo uninstall segul
-```
-
-Rust toolchain, including cargo, can be uninstall easily too:
-
-```Bash
-rustup self uninstall
-```
-
-Remove the app manually if you use the pre-compiled binary.
 
 ## Command Structure
 
