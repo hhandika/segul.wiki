@@ -4,4 +4,4 @@
 
 `segul`'s low memory footprint allows the app to run on a computer with limited RAM. In our test, `segul` can process >4000 UCE loci on Macbook Air 2015 with 4 Gb of RAM. It still does it faster than running a program using Biophyton library on a faster and more recent computer system equipped with a 12-core (24-thread) Ryzen 3900x CPU and 32 Gb of RAM.
 
-This docs provide all details on using `segul`.
+This docs provide all details on using `segul`. Unlike the usage instruction in the `README` file, this documention assumes no/limited experience in using command line application.
