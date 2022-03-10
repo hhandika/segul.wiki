@@ -6,6 +6,6 @@
 
 This docomentation provides all the details on using `segul`. Unlike the usage instruction in the [README](https://github.com/hhandika/segul), it assumes no to limited experience in using command line application.
 
-## Don't have time read all the documentation?
+## Don't have time to read all the documentation?
 
 After installing `segul`, we recommend to read the overview sections at the top of Command Options and Usages pages. It will give you general ideas how segul works. Then, feel free to read the specific function instructions for your use cases.
